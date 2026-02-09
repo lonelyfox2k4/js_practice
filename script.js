@@ -46,7 +46,7 @@ btn.disabled = !valid;
 }
 
 
-[name, email, pass, confirm].forEach(i => i.oninput = validate);
+[username, email, pass, confirm].forEach(i => i.oninput = validate);
 
 
 document.getElementById("registerForm").onsubmit = e => {
